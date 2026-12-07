@@ -79,9 +79,10 @@ export const giftList: { examples: boolean; groups: readonly GiftGroup[] } = {
       id: "fraldas",
       title: "Fraldas",
       items: [
-        { id: "fralda-p", name: "Fralda tamanho P", total: 8, unit: PACOTE, examples: pampers("P") },
-        { id: "fralda-m", name: "Fralda tamanho M", total: 12, unit: PACOTE, examples: pampers("M") },
-        { id: "fralda-g", name: "Fralda tamanho G", total: 7, unit: PACOTE, examples: pampers("G") },
+        // ~25 convidadas: nem todas levam fralda (a lista tem outros itens) — meta de ~15 pacotes
+        { id: "fralda-p", name: "Fralda tamanho P", total: 5, unit: PACOTE, examples: pampers("P") },
+        { id: "fralda-m", name: "Fralda tamanho M", total: 6, unit: PACOTE, examples: pampers("M") },
+        { id: "fralda-g", name: "Fralda tamanho G", total: 4, unit: PACOTE, examples: pampers("G") },
       ],
     },
     {
