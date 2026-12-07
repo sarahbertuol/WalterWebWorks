@@ -51,7 +51,8 @@ export default function GiftListPage() {
           <DecorativeDivider variant="heart" reveal={false} />
         </header>
 
-        <GiftTabs groups={giftList.groups.map(({ id, title, tab }) => ({ id, title: tab ?? title }))} />
+        {/* category tabs only help when there is more than one group */}
+        {giftList.groups.length > 1 && <GiftTabs groups={giftList.groups.map(({ id, title, tab }) => ({ id, title: tab ?? title }))} />}
         <GiftList groups={giftList.groups} />
 
         <p className="lw-gl__back">
