@@ -71,7 +71,7 @@ Sem o banco, a lista aparece mas os botões "Comprei" ficam apagados (não deixa
 - Cada item: `id` (fixo, nunca mude depois de publicar), `name`, `note` (opcional).
 - `total` = quantas unidades precisamos (sem `total` = 1). `unit` = [singular, plural] (pacote/pacotes…).
 - `examples` = produtos do botão "ver exemplos", cada um com links (farmácia ou busca do Google). `examplesNote` = frase no topo da popup.
-- Fraldas: Pampers Premium Care, pacote Jumbo — P 7 · M 11 · G 7 pacotes (~25 convidadas, ~1 por pessoa) (marca no "ver exemplos").
+- Fraldas: Pampers Premium Care, pacote Jumbo — P 7 · M 15 · G 10 pacotes (marca no "ver exemplos").
 - `tab` = nome curto do grupo na barra de categorias (ex.: "Banho" para "Banho e troca").
 - Para acrescentar um item: copie uma linha do grupo, troque o `id` (novo) e o nome.
 

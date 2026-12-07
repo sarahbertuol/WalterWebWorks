@@ -44,11 +44,11 @@ export const giftList: { examples: boolean; groups: readonly GiftGroup[] } = {
     {
       id: "fraldas",
       title: "Fraldas",
-      // ~25 convidadas: cerca de 1 pacote Jumbo por pessoa
+      // P quase todo o período · M o período inteiro (~2–6 meses) · G o começo
       items: [
         { id: "fralda-p", name: "Fralda tamanho P", total: 7, unit: PACOTE, examples: pampers("P") },
-        { id: "fralda-m", name: "Fralda tamanho M", total: 11, unit: PACOTE, examples: pampers("M") },
-        { id: "fralda-g", name: "Fralda tamanho G", total: 7, unit: PACOTE, examples: pampers("G") },
+        { id: "fralda-m", name: "Fralda tamanho M", total: 15, unit: PACOTE, examples: pampers("M") },
+        { id: "fralda-g", name: "Fralda tamanho G", total: 10, unit: PACOTE, examples: pampers("G") },
       ],
     },
   ],
